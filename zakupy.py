@@ -12,4 +12,6 @@ for sklep, produkty in zakupy.items():
 
 print(f"W sumie kupuję {liczba_produktów} produktów.")
 
-#Zmiana do zadania z Gita"
+#Zmiana do zadania z Gita
+
+#Druga zmiana do zadania z Gita
