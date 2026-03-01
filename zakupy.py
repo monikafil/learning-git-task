@@ -11,3 +11,5 @@ for sklep, produkty in zakupy.items():
     liczba_produktów += len(produkty)
 
 print(f"W sumie kupuję {liczba_produktów} produktów.")
+
+#Zmiana do zadania z Gita"
